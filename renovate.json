@@ -11,7 +11,7 @@
   "includePaths": [
     "pyproject.toml",
     "uv.lock",
-    ".github/workflows/validate.yml",
+    ".github/workflows/*.yml",
     "renovate.json"
   ],
   "packageRules": [
